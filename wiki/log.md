@@ -23,3 +23,22 @@ Nhật ký append-only ghi lại toàn bộ các thao tác trên wiki.
 **Trang chưa tạo** (khái niệm được đề cập nhưng cần thêm nguồn):
 - `sujet.md` — Cần nội dung tập 2
 - `noosphere.md` — Cần nội dung tập 4
+
+---
+
+## 2026-06-28 — Ingest chunk 006–010: Kết thúc lời tựa & Mission impossible
+
+**Nguồn**: raw/chunk_006.txt đến raw/chunk_010.txt (Chunk 6–10 / 588)
+**Nội dung**: Phần cuối lời tựa tổng quát — Morin kể hành trình hoàn thành tập 5 & 6, lan tỏa quốc tế, tính hologrammatic của bộ sách, cải cách tư duy. Chunk 8–10 là "Mission impossible" — nguồn gốc khái niệm *méthode*, điều kiện viết tập 1.
+
+**Trang đã tạo**:
+- `wiki/reforme-de-la-pensee.md` — Cải cách tư duy và giảng dạy; Pascal; lan tỏa quốc tế
+- `wiki/hologramme-epistemologique.md` — Tính hologrammatic; tác phẩm không thể phân loại
+- `wiki/ethique-complexe.md` — Tập 6; đạo đức học phức hợp; hoàn cảnh viết bi thảm
+
+**Trang đã cập nhật**:
+- `wiki/edgar-morin.md` — Thêm: cộng tác viên, tiếp nhận quốc tế, ẩn dụ fresco, tác phẩm mới
+- `wiki/la-methode-apercu.md` — Thêm: hologrammatic, tác phẩm không phân loại, Pascal, cải cách tư duy
+- `wiki/dialogique.md` — Thêm nguồn chunk_008
+- `wiki/boucle-recursive.md` — Thêm nguồn chunk_008
+- `wiki/index.md` — Thêm 3 trang mới, cập nhật bảng nguồn đã xử lý

@@ -2,9 +2,9 @@
 
 **Tóm tắt**: Khái niệm Morin phát triển để vượt qua nhân quả tuyến tính — trong một vòng lặp đệ quy, sản phẩm và hiệu ứng cũng là nguyên nhân và tác nhân tạo ra chính nó.
 
-**Nguồn**: raw/chunk_001.txt, raw/chunk_003.txt
+**Nguồn**: raw/chunk_001.txt, raw/chunk_003.txt, raw/chunk_008.txt
 
-**Cập nhật lần cuối**: 2026-06-27
+**Cập nhật lần cuối**: 2026-06-28
 
 ---
 

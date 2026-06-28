@@ -2,9 +2,9 @@
 
 **Tóm tắt**: Khái niệm do Morin xây dựng để thay thế biện chứng pháp (dialectique) của Hegel/Marx — một dạng tư duy có khả năng *giữ nguyên* các mâu thuẫn thay vì giải quyết chúng bằng tổng hợp.
 
-**Nguồn**: raw/chunk_001.txt, raw/chunk_003.txt
+**Nguồn**: raw/chunk_001.txt, raw/chunk_003.txt, raw/chunk_008.txt
 
-**Cập nhật lần cuối**: 2026-06-27
+**Cập nhật lần cuối**: 2026-06-28
 
 ---
 
