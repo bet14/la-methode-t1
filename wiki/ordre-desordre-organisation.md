@@ -2,9 +2,9 @@
 
 **Tóm tắt**: Ba khái niệm mà Morin xem là bộ ba không thể tách rời trong việc hiểu thực tại vật lý và sinh học — trật tự, hỗn loạn, và tổ chức không loại trừ nhau mà đồng thời cần thiết cho nhau.
 
-**Nguồn**: raw/chunk_003.txt
+**Nguồn**: raw/chunk_003.txt, raw/chunk_012.txt
 
-**Cập nhật lần cuối**: 2026-06-27
+**Cập nhật lần cuối**: 2026-06-29
 
 ---
 

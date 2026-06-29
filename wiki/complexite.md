@@ -2,9 +2,9 @@
 
 **Tóm tắt**: Khái niệm trung tâm của toàn bộ *La Méthode* — tư tưởng rằng thực tại không thể được hiểu bằng cách phân tách và rút gọn, mà phải được tiếp cận qua các mối liên hệ, vòng lặp, và mâu thuẫn nội tại.
 
-**Nguồn**: raw/chunk_001.txt, raw/chunk_003.txt, raw/chunk_004.txt, raw/chunk_005.txt
+**Nguồn**: raw/chunk_001.txt, raw/chunk_003.txt, raw/chunk_004.txt, raw/chunk_005.txt, raw/chunk_012.txt, raw/chunk_016.txt, raw/chunk_022.txt, raw/chunk_023.txt, raw/chunk_024.txt
 
-**Cập nhật lần cuối**: 2026-06-27
+**Cập nhật lần cuối**: 2026-06-29
 
 ---
 
@@ -47,6 +47,29 @@ Tri thức phức hợp bao gồm trong bản thân nó:
 
 Đây là lý do Morin không thể tách rời "tri thức về tự nhiên" và "bản chất của tri thức" — chúng là một vòng lặp không thể phân đôi.
 
+## Nguồn gốc vấn đề — từ Introduction Générale
+
+Ngay đầu phần chính văn tập 1, Morin trình bày **5 niềm tin** dẫn đến toàn bộ *La Méthode* (xem [[introduction-generale]]). Trong đó, hai niềm tin cốt lõi nhất về complexité:
+
+- **Các nguyên tắc tri thức hiện tại che khuất điều cần thiết phải biết** — chính nguyên tắc *disjonction* và *réduction* ngăn cản ta thấy complexité của thực tại.
+- **Mối quan hệ bị đối xử tệ** — quan hệ hoặc vô hình, hoặc bị thâu tóm vào một cực.
+
+### Triple impossibilité — Ba bức tường
+
+Khi cố gắng khớp nối khoa học nhân văn, sinh học và vật lý, Morin gặp ba bức tường không thể vượt:
+
+| Bức tường | Nội dung |
+|-----------|----------|
+| **Mur encyclopédique** | Mạch nối yêu cầu tri thức bao trùm toàn bộ lĩnh vực — quá sức một người |
+| **Mur épistémologique** | Phải thay thế nguyên tắc *disjonction* bằng một nguyên tắc liên kết — "doublement insondable" |
+| **Mur logique** | Mối quan hệ vật lý ↔ nhân văn là **vòng tròn**: dẫn đến nghịch lý logic *ad infinitum* |
+
+Tuy nhiên, Morin kết luận: không thể từ bỏ sứ mệnh — *"la démission est devenue encore plus impossible"* (xem [[introduction-generale]]).
+
+### Disjonction giữa các khoa học
+
+Hậu quả cụ thể của paradigme disjonction: vật lý và sinh học chỉ giao tiếp qua "vài eo hẹp"; chính vật lý bị phân mảnh thành vi vật lý, vật lý vũ trụ, vật lý cổ điển. Con người bị đứt thành từng mảnh. Đây là *atomisation généralisée* của tri thức.
+
 ## Các trang liên quan
 
 - [[edgar-morin]]
@@ -56,3 +79,4 @@ Tri thức phức hợp bao gồm trong bản thân nó:
 - [[boucle-recursive]]
 - [[ordre-desordre-organisation]]
 - [[auto-eco-organisation]]
+- [[introduction-generale]]

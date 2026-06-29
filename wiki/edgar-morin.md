@@ -2,9 +2,9 @@
 
 **Tóm tắt**: Nhà triết học và xã hội học người Pháp, tác giả bộ 6 tập *La Méthode* (1977–2006), cha đẻ của tư tưởng phức hợp (*pensée complexe*).
 
-**Nguồn**: raw/chunk_001.txt, raw/chunk_002.txt, raw/chunk_003.txt, raw/chunk_004.txt, raw/chunk_005.txt, raw/chunk_006.txt, raw/chunk_007.txt, raw/chunk_008.txt
+**Nguồn**: raw/chunk_001.txt – raw/chunk_020.txt
 
-**Cập nhật lần cuối**: 2026-06-28
+**Cập nhật lần cuối**: 2026-06-29
 
 ---
 

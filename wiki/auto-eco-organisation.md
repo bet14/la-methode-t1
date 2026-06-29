@@ -2,9 +2,9 @@
 
 **Tóm tắt**: Khái niệm Morin xây dựng trong tập 2 để mô tả đặc tính của sinh vật sống — chúng vừa *tự tổ chức* (auto) vừa phụ thuộc vào môi trường (éco), hai tính chất tưởng mâu thuẫn nhưng thực ra không thể tách rời.
 
-**Nguồn**: raw/chunk_004.txt, raw/chunk_005.txt
+**Nguồn**: raw/chunk_004.txt, raw/chunk_005.txt, raw/chunk_014.txt, raw/chunk_015.txt
 
-**Cập nhật lần cuối**: 2026-06-27
+**Cập nhật lần cuối**: 2026-06-29
 
 ---
 

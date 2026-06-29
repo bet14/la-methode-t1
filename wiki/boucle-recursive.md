@@ -37,6 +37,16 @@ Trong vòng lặp đệ quy, không có điểm bắt đầu tuyệt đối. Xã
 - Boucle récursive là cơ chế của [[auto-eco-organisation]]: sinh vật tự tổ chức bằng cách tái tạo liên tục các thành phần của chính mình từ môi trường bên ngoài.
 - Trong tri thức học: *La Connaissance de la Connaissance* — hành động biết được áp dụng lên chính hành động biết, tạo thành vòng lặp tự tham chiếu.
 
+## Từ cercle vicieux đến cycle vertueux
+
+Trong Introduction Générale, Morin đề xuất một bước ngoặt quyết định: thay vì **phá vỡ** vòng tròn luẩn quẩn (cercle vicieux) — như truyền thống khoa học vẫn làm bằng cách cô lập hoặc rút gọn một vế — ta phải **giữ nguyên** sự tuần hoàn và biến nó thành *cycle vertueux*.
+
+> "Il ne faut pas briser nos circularités, il faut au contraire veiller à ne pas s'en détacher. Le cercle sera notre roue, notre route sera spirale."
+
+Phá vỡ vòng tròn = rơi trở lại dưới sự thống trị của principe de disjonction. Giữ vòng tròn = tôn trọng các điều kiện khách quan của tri thức con người (luôn bao gồm nghịch lý và bất định), đồng thời mở ra khả năng tri thức phản thân.
+
+**Ẩn dụ xoắn ốc**: hành trình không phải là một vòng lặp đóng kín mà là xoắn ốc (*spirale*) — quay về điểm khởi đầu là điều chính xác làm ta xa rời điểm khởi đầu đó, vì người trở về đã thay đổi. (Xem [[introduction-generale]] — "Caminante no hay camino")
+
 ## Các trang liên quan
 
 - [[dialogique]]
@@ -44,3 +54,4 @@ Trong vòng lặp đệ quy, không có điểm bắt đầu tuyệt đối. Xã
 - [[ordre-desordre-organisation]]
 - [[auto-eco-organisation]]
 - [[paradigme]]
+- [[introduction-generale]]

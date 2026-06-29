@@ -2,9 +2,9 @@
 
 **Tóm tắt**: Bộ sách 6 tập của Edgar Morin xuất bản trong gần 30 năm (1977–2006), nhằm xây dựng một phương pháp tri thức có thể đối mặt với sự phức hợp của thực tại.
 
-**Nguồn**: raw/chunk_001.txt, raw/chunk_002.txt, raw/chunk_003.txt, raw/chunk_004.txt, raw/chunk_005.txt, raw/chunk_006.txt, raw/chunk_007.txt
+**Nguồn**: raw/chunk_001.txt – raw/chunk_016.txt
 
-**Cập nhật lần cuối**: 2026-06-28
+**Cập nhật lần cuối**: 2026-06-29
 
 ---
 
